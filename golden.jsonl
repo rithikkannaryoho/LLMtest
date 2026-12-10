@@ -1,0 +1,12 @@
+{"ticket": "I was charged twice this month", "expected": "Billing"}
+{"ticket": "App crashes when I open it", "expected": "Technical"}
+{"ticket": "Change my email address", "expected": "Account"}
+{"ticket": "I never received my invoice", "expected": "Billing"}
+{"ticket": "Cannot upload files", "expected": "Technical"}
+{"ticket": "I forgot my password", "expected": "Account"}
+{"ticket": "Why did my subscription price go up?", "expected": "Billing"}
+{"ticket": "I get a 500 error when saving", "expected": "Technical"}
+{"ticket": "Please delete my account", "expected": "Account"}
+{"ticket": "Cancel my plan and stop billing me", "expected": "Billing"}
+{"ticket": "The export button does nothing", "expected": "Technical"}
+{"ticket": "I can't log in, my account is locked", "expected": "Account"}
